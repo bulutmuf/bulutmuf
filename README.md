@@ -10,7 +10,7 @@
 
 ### 🦞 about me
 
-Backend engineer. Systems architect. Open-source contributor. 
+Software developer. Backend-focused. Open-source contributor. 
 
 Currently building CRIAI, a dedicated platform for high-accessibility generative AI. Focused on performance-critical systems, infrastructure scalability, and clean architecture.
 
