@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi+I'm+Bulut+M%C3%BCft%C3%BCo%C4%9Flu+%F0%9F%91%8B;Founder+of+CRIAI;Building+the+future+of+Generative+AI" alt="Typing SVG" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Bulut Müftüoğlu"></picture>
 
-<a href="https://www.criai.art"><img src="assets/criai.svg" alt="CRIAI"></a> <a href="https://linkedin.com/in/bulutmuftuoglu"><img src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://twitter.com/bulutmuf"><img src="assets/x.svg" alt="@bulutmuf on X"></a> <img src="assets/location.svg" alt="Istanbul, Turkey">
+<a href="https://linkedin.com/in/bulutmuftuoglu"><img src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://twitter.com/bulutmuf"><img src="assets/x.svg" alt="X"></a> <img src="assets/location.svg" alt="Istanbul, Turkey">
 
 *Backend developer who cares more about how products feel than how they scale.*
 
 </div>
 
-### About me
+### ☁️ About me
 
 Software developer. Backend-focused. Open-source contributor. 
 
