@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Bulut Müftüoğlu"></picture>
 
-<a href="https://linkedin.com/in/bulutmuftuoglu"><img src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://twitter.com/bulutmuf"><img src="assets/x.svg" alt="X"></a> <img src="assets/location.svg" alt="Istanbul, Turkey">
+<a href="https://muftuoglu.dev"><img src="assets/website.svg" alt="muftuoglu.dev"></a> <a href="https://linkedin.com/in/bulutmuftuoglu"><img src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="https://x.com/bulutmuf"><img src="assets/twitter.svg" alt="Twitter"></a> <a href="https://instagram.com/bulutmuf"><img src="assets/instagram.svg" alt="Instagram"></a> <img src="assets/location.svg" alt="Istanbul, Turkey">
 
 *Backend developer who cares more about how products feel than how they scale.*
 
