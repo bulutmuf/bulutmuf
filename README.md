@@ -8,7 +8,7 @@
 
 </div>
 
-### 👋 About me
+### About me
 
 Software developer. Backend-focused. Open-source contributor. 
 
